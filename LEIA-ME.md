@@ -2,6 +2,9 @@
 
 Projeto Java de console para cadastrar autores, livros, participantes e encontros de leitura.
 
+**Disciplina:** Programação Orientada à Objto 
+**Alunos:** Bruno Moraes e Heitor Freixo
+
 ## Executar no NetBeans
 
 1. Extraia o ZIP por completo.
